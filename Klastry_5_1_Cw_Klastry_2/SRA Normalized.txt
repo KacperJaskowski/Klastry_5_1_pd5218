@@ -1,0 +1,1 @@
+Dane z sekwencjonowania RNA zostały pobrane z platformy National Institutes of Health (NIH) za pośrednictwem bazy NCBI Sequence Read Archive (SRA). Plik pobrano bezpośrednio z przeglądarki eksperymentów w znormalizowanym formacie (SRA Normalized).
