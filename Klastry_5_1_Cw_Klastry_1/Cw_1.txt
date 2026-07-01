@@ -1,0 +1,15 @@
+Po zapoznaniu się z każdą platformą, proszę o przygotowanie krótkiej notatki w formacie
+tekstowym z odpowiedzią na pytania:
+1. Jakiego typu dane bioinformatyczne przetwarza Pan/Pani hobbystyczne lub w pracy zawodowej ?
+Zawodowo zajmuję się analityką danych medycznych. Tworzę analizy dotyczące wydajności procesów laboratoryjnych. Hobbystycznie eksperymentuję z wykorzystaniem uczenia maszynowego oraz AlphaFold, do tworzenia symulacji interakcji między cząsteczkami chemicznymi a białkami.
+
+2. Jakiego typu dane chciałby/ałałby Pan/Pani nauczyć się przetwarzać - dlaczego ?
+Chciałbym nauczyć się przetwarzać dane kliniczne pacjentów w ścisłym powiązaniu z wynikami i efektami wdrażanych terapii. Interesuje mnie zbadanie, jak wyselekcjonowana in silico cząsteczka zachowuje się w złożonym, żywym organizmie.
+
+3. Która platforma wydaje się najbardziej odpowiednia do analizy danych
+bioinformatycznych i dlaczego ?
+Najbardziej odpowiednia wydaje się Google Cloud Platform. Oferuje ona środowisko do trenowania i wdrażania modeli ML oraz infrastrukturę sprzętową, taką jak układy TPU, które są kluczowe przy zasobożernych algorytmach.
+
+4. Jakie konkretne narzędzia lub usługi chciałby/ałaby Pan/Pani przetestować w swoim projekcie ? Dlaczego?
+Chciałbym przetestować połączenie Cloud Batch oraz Vertex AI. Cloud Batch byłby mi potrzebny do wykonywania równolegle obliczeń. Używając go mógłbym rozdzielić symulacje wielu różnych cząsteczek na kilka maszyn jednocześnie.
+Z kolei Vertex AI posłużyłoby mi do analizy tych wyników. Chciałbym tam wytrenować modele uczenia maszynowego, które na podstawie zebranych danych potrafiłyby przewidzieć np. siłę wiązania kolejnych cząsteczek.
